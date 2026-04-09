@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Pipedrive OAuth Callback</title></head>
+<body>
+<p>Authorization complete. You can close this window.</p>
+<script>
+const params = new URLSearchParams(window.location.search);
+const code = params.get('code');
+if (code) {
+  document.title = 'code:' + code;
+}
+</script>
+</body>
+</html>
